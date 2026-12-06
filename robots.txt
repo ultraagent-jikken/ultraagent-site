@@ -45,4 +45,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ultraagent-jikken.example/sitemap.xml
+Sitemap: https://ultraagent-jikken.github.io/ultraagent-site/sitemap.xml
