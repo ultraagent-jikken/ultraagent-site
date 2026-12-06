@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 公開時に実URLへ差し替え：現在はプレースホルダ https://ultraagent-jikken.example/ を使用しています。サイトを実際に公開する際は、すべてのURLを実URLに置き換えてください。（XML仕様上、宣言が先頭必須のためコメントは宣言直後に配置） -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://ultraagent-jikken.example/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
