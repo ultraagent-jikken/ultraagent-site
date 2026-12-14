@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,27 +14,27 @@
   </url>
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/kpi.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/records.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/safety.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 <url>
 <loc>https://ultraagent-jikken.github.io/ultraagent-site/kaku.html</loc>
-<lastmod>2026-12-09</lastmod>
+<lastmod>2026-12-15</lastmod>
 <changefreq>weekly</changefreq>
 </url>
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/kaku-method.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
