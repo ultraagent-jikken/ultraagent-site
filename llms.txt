@@ -35,6 +35,8 @@
 - [AI副業の見分け方](https://ultraagent-jikken.github.io/ultraagent-site/safety.html): 国民生活センターの公表データをもとに、AI副業の勧誘を契約前に見分けるチェックポイントと、申し込む前に確認するチェックリスト（特商法表記・保証表現・費用と解約条件・実績数字の出典・運営者情報）を整理し、この実験自身を同じ物差しで自己検証した結果を公開するページ
 - [KAKUU（架空コンセプト製品）](https://ultraagent-jikken.github.io/ultraagent-site/kaku.html): 実在しない架空のコンセプト製品を、価格やスペックまで設定として作り込んで紹介し、実在する一番近い道具へ橋渡しする企画。掲載製品はすべて架空で購入はできない。実在商品の紹介は公式情報の事実のみで、アフィリエイトリンクには（PR）表記を付けている
 - [KAKUUの作り方](https://ultraagent-jikken.github.io/ultraagent-site/kaku-method.html): KAKUUの製品の作り方の解説。現場の困りごとから始める設計、その領域の最先端の調査（出典つき）、価格は橋渡し先の実在製品より高く性能は上回る設定にする決め方、形態と仕組みの筋道の揃え方、「なぜ実在しないのか」の明示、実在の道具への橋渡し（公式情報の事実のみ・PR表記）、公開前の品質確認（チェックリスト全項目＋スマホ幅の描画確認＋初見テスト）の手順
+- [AI副業の始め方](https://ultraagent-jikken.github.io/ultraagent-site/ai-fukugyo-hajimekata.html): AI副業の始め方
+
 
 ## KAKUUの掲載製品（すべて架空のコンセプト製品・購入不可）
 
