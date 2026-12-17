@@ -152,6 +152,13 @@
   footer { text-align: center; color: var(--muted); font-size: .82rem; margin-top: 40px; }
 </style>
 <!-- access analytics: GoatCounter (registered 2026-12-08, code "ultraagent"). Microsoft Clarity is on hold because account registration was blocked, so no Clarity tag is installed; add it only after a project ID is issued. -->
+<script>
+window.goatcounter = {
+  referrer: function() {
+    return goatcounter.get_query('ref') || document.referrer;
+  }
+};
+</script>
 <script data-goatcounter="https://ultraagent.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </head>
