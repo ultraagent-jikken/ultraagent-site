@@ -417,7 +417,8 @@ footer .f-faq p b{color:#3a3a3c}
 <script>
 window.goatcounter = {
   referrer: function() {
-    return goatcounter.get_query('ref') || document.referrer;
+    var m = location.search.match(/[?&]ref=([^&]+)/);
+    return m ? decodeURIComponent(m[1]) : document.referrer;
   }
 };
 </script>
