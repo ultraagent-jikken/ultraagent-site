@@ -1,45 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 公開URL確定済み（2026-12-06）。kpi.html / records.html / safety.html を追加 -->
+<!-- 2026-12-19監査で整備：ai-fukugyo-hajimekata.html を追加し、lastmod を実更新日に合わせた -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ultraagent-jikken.github.io/ultraagent-site/tool.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://ultraagent-jikken.github.io/ultraagent-site/kpi.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://ultraagent-jikken.github.io/ultraagent-site/records.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://ultraagent-jikken.github.io/ultraagent-site/safety.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ultraagent-jikken.github.io/ultraagent-site/ai-fukugyo-hajimekata.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://ultraagent-jikken.github.io/ultraagent-site/kaku.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://ultraagent-jikken.github.io/ultraagent-site/kaku-method.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ultraagent-jikken.github.io/ultraagent-site/tool.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://ultraagent-jikken.github.io/ultraagent-site/kpi.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://ultraagent-jikken.github.io/ultraagent-site/ai-fukugyo-hajimekata.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://ultraagent-jikken.github.io/ultraagent-site/records.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://ultraagent-jikken.github.io/ultraagent-site/safety.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://ultraagent-jikken.github.io/ultraagent-site/kaku-method.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
